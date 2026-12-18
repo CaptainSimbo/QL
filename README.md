@@ -4,6 +4,23 @@ An emulation of the Sinclair QL with 640kB of RAM and two double-density CST QDi
 
 So far, this has only been tested on an Olimex `esp32-sbc-fabgl` [board](https://www.olimex.com/Products/Retro-Computers/ESP32-SBC-FabGL/open-source-hardware).
 
+It has been built with both the Arduino IDE and [uC-Makefile](https://github.com/jscrane/uC-Makefile/), by default a console keyboard is used.
+
+If you want to use a PS/2 keyboard, check `Makefile` for build flags and add them to `build_opt.h`.
+
+## Function Keys
+
+`F1` to `F5` are taken by the QL itself.
+
+The emulator uses:
+- `F6` to reset the machine
+- `F7` to select device for image
+- `F8` to advance to next image on device
+- `Ctrl-F8` to rewind to first image on device
+- `F9` to update last checkpoint
+- `Shift-F9` to create a new checkpoint
+- `F10` to restore the selected checkpoint
+
 ## Missing Features
 
 - `KEYROW` doesn't work
@@ -31,16 +48,3 @@ The `roms/` directory contains some original images downloaded from [here](https
 - `MF_en.rom`: QDOS 1.14, rom version `MF`
 - `min198_qem.rom`: Minerva 1.98
 - `tkii220.rom`: QJUMP Toolkit II, version 2.20 ([here](https://www.lingula.org.uk/~steve/share/ToolKit-II-Manual.pdf) is the manual for version 2.13)
-
-## Function Keys
-
-`F1` to `F5` are taken by the QL itself.
-
-The emulator uses:
-- `F6` to reset the machine
-- `F7` to select device for image
-- `F8` to advance to next image on device
-- `Ctrl-F8` to rewind to first image on device
-- `F9` update last checkpoint
-- `Shift-F9` create new checkpoint
-- `F10` restore selected checkpoint
