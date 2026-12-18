@@ -111,7 +111,7 @@ void setup() {
 	memory.put(tkii, 0x0c000);
 	memory.put(io, 0x10000);
 	memory.put(screen, 0x20000);
-	memory.put(user_ram, 0x28000);
+	memory.put(user_ram, 0x30000);
 	memory.put(qdisc, 0xc0000);
 	memory.put(floppy, 0xc3f00);
 
